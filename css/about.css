@@ -1,0 +1,15 @@
+.about-section { background: linear-gradient(180deg, rgba(13, 30, 49, .62), rgba(8, 19, 32, .42)); }
+.about-layout { display: grid; grid-template-columns: 1fr .9fr; align-items: center; gap: clamp(45px, 8vw, 110px); }
+.about-copy p { margin: 0 0 17px; color: var(--muted); }
+.about-copy .about-lead { color: #dce6f1; font-size: 1.16rem; line-height: 1.75; }
+.about-facts { display: grid; grid-template-columns: repeat(2, 1fr); gap: 13px; }
+.fact-card { min-height: 145px; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; padding: 20px; border: 1px solid var(--line); border-radius: 13px; background: linear-gradient(145deg, rgba(20, 39, 60, .75), rgba(12, 25, 41, .72)); box-shadow: 0 14px 36px rgba(0,0,0,.08); transition: transform .22s ease, border-color .22s ease; }
+.fact-card:hover { transform: translateY(-4px); border-color: rgba(90, 177, 204, .34); }
+.fact-icon { width: 30px; height: 30px; display: grid; place-items: center; margin-bottom: 11px; border: 1px solid rgba(91, 158, 221, .19); border-radius: 8px; background: rgba(74, 137, 201, .12); color: #81b9f4; font-size: .98rem; }
+.fact-label { color: #91a1b3; font-size: .74rem; }
+.fact-card strong { margin-top: 3px; color: #e9f1f9; font-size: .95rem; font-weight: 600; }
+.fact-highlight { border-color: rgba(80, 192, 179, .21); }
+.fact-highlight .fact-icon { border-color: rgba(74, 202, 183, .2); background: rgba(45, 165, 153, .11); color: var(--teal); }
+.fact-highlight strong { color: #8be2d2; font-size: 1.08rem; }
+@media (max-width: 760px) { .about-layout { grid-template-columns: 1fr; gap: 27px; } }
+@media (max-width: 440px) { .about-facts { gap: 9px; } .fact-card { min-height: 130px; padding: 15px; } }

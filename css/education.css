@@ -1,0 +1,23 @@
+.education-section { overflow: hidden; }
+.education-card { position: relative; display: grid; grid-template-columns: 54px 1fr auto; align-items: center; gap: 23px; padding: 31px 35px; border: 1px solid rgba(109, 162, 206, .19); border-radius: 15px; background: linear-gradient(115deg, rgba(16, 34, 55, .91), rgba(13, 29, 46, .78)); box-shadow: 0 20px 60px rgba(0,0,0,.13); }
+.education-marker { width: 52px; height: 52px; display: grid; place-items: center; border: 1px solid rgba(93, 165, 220, .28); border-radius: 13px; background: linear-gradient(140deg, rgba(70, 137, 213, .22), rgba(67, 192, 176, .11)); color: #82c9db; font-size: 1.45rem; }
+.education-topline { display: flex; flex-wrap: wrap; gap: 10px 20px; align-items: center; color: #93a6ba; font-size: .71rem; }
+.education-type { color: var(--teal); font-weight: 700; letter-spacing: .12em; }
+.education-period { padding: 4px 9px; border: 1px solid rgba(157, 184, 212, .13); border-radius: 5px; }
+.education-content h3 { margin: 11px 0 2px; font-size: 1.38rem; font-weight: 620; letter-spacing: -.025em; }
+.education-content h3 span { color: #aab9c9; font-weight: 450; }
+.education-branch { margin: 2px 0; color: #b9c9d9; font-size: .94rem; }
+.education-university { margin: 7px 0 0; color: var(--muted); font-size: .86rem; }
+.education-result { min-width: 104px; padding-left: 24px; border-left: 1px solid var(--line); }
+.education-result span { display: block; color: #91a2b3; font-size: .72rem; }
+.education-result strong { display: block; color: #87dbd0; font-size: 2rem; line-height: 1.25; letter-spacing: -.05em; }
+.education-result strong span { display: inline; color: inherit; font-size: inherit; }
+.semester-note { display: flex; align-items: center; gap: 9px; margin: 18px 0 0 78px; color: #99aabd; font-size: .83rem; }
+@media (max-width: 640px) {
+  .education-card { grid-template-columns: 44px 1fr; gap: 14px; padding: 23px 18px; }
+  .education-marker { width: 42px; height: 42px; font-size: 1.2rem; }
+  .education-content h3 { font-size: 1.15rem; }
+  .education-result { grid-column: 2; display: flex; align-items: baseline; gap: 10px; padding: 12px 0 0; border: 0; border-top: 1px solid var(--line); }
+  .education-result strong { font-size: 1.5rem; }
+  .semester-note { margin-left: 58px; }
+}
